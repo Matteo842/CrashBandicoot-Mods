@@ -8,6 +8,7 @@ They contain only original code. No game files, textures, models, sounds or musi
 | Mod | What it does |
 | --- | --- |
 | [auto-spin](auto-spin) | In levels, holding Cross (jump) also presses Square (spin). Menus and the map are not affected. |
+| [hardcore](hardcore) | One life and no Aku Aku: one death is game over. Counts the levels you finish and keeps the best run. Your saves keep their real lives. |
 
 To install one by hand, unzip it into `mods/<mod id>/` next to the game and enable it in the launcher's Mods page.
 
