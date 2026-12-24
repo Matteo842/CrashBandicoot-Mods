@@ -1,0 +1,14 @@
+# CrashBandicoot-Mods
+
+Mods for [Crash Bandicoot: Recompiled](https://github.com/Matteo842/CrashBandicoot-Launcher).
+The zip files are in the [releases](https://github.com/Matteo842/CrashBandicoot-Mods/releases).
+
+They contain only original code. No game files, textures, models, sounds or music.
+
+| Mod | What it does |
+| --- | --- |
+| [auto-spin](auto-spin) | In levels, holding Cross (jump) also presses Square (spin). Menus and the map are not affected. |
+
+To install one by hand, unzip it into `mods/<mod id>/` next to the game and enable it in the launcher's Mods page.
+
+Code license: [MIT](LICENSE).
