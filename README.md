@@ -8,6 +8,7 @@ They contain only original code. No game files, textures, models, sounds or musi
 | Mod | What it does |
 | --- | --- |
 | [auto-spin](auto-spin) | In levels, holding Cross (jump) also presses Square (spin). Menus and the map are not affected. |
+| [speedrun-timer](speedrun-timer) | Level timer with your best time for each level. The time is the same at every frame rate. Needs launcher 3.0. |
 
 To install one by hand, unzip it into `mods/<mod id>/` next to the game and enable it in the launcher's Mods page.
 
