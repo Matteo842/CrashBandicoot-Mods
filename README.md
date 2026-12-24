@@ -8,6 +8,7 @@ They contain only original code. No game files, textures, models, sounds or musi
 | Mod | What it does |
 | --- | --- |
 | [auto-spin](auto-spin) | In levels, holding Cross (jump) also presses Square (spin). Menus and the map are not affected. |
+| [chaos-mod](chaos-mod) | In levels, every 20 to 30 seconds a random effect changes the controls for a few seconds. |
 
 To install one by hand, unzip it into `mods/<mod id>/` next to the game and enable it in the launcher's Mods page.
 
