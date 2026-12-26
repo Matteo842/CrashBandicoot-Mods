@@ -10,6 +10,7 @@ They contain only original code. No game files, textures, models, sounds or musi
 | [auto-spin](auto-spin) | In levels, holding Cross (jump) also presses Square (spin). Menus and the map are not affected. |
 | [chaos-mod](chaos-mod) | In levels, every 20 to 30 seconds a random effect changes the controls for a few seconds. |
 | [hardcore](hardcore) | One life and no Aku Aku: one death is game over. Counts the levels you finish and keeps the best run. Your saves keep their real lives. |
+| [speedrun-timer](speedrun-timer) | Level timer with your best time for each level. The time is the same at every frame rate. Needs launcher 3.0. |
 
 To install one by hand, unzip it into `mods/<mod id>/` next to the game and enable it in the launcher's Mods page.
 
